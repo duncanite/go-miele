@@ -1,0 +1,7 @@
+description: "Design research for a Go module for Miele connected appliances: what the devices offer and the ways into them. Nothing is built yet."
+topics:
+  - go
+  - golang
+  - home-automation
+  - miele
+  - smart-home
